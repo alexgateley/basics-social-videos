@@ -1,4 +1,4 @@
-﻿# PC render status
+# PC render status
 
 | time (PC local) | job | brands | result |
 |---|---|---|---|
@@ -54,4 +54,5 @@ Notes for the Mac: (1) RN end card in vs-medrt-common shows @thernbasics; the br
 | 2026-12-08 | painted extras (1208c-extra) | rn / medic | DONE: vs-nebulizer...-extra (rn, posts Dec 9), vs-hypo...-extra (medic, posts Dec 11) |
 | 2026-12-08 | central-lines wedge + profile (1208d) | medic | DONE after re-voice: the first renders failed take edges (wedge takes 02/03/08, profile take 01). 54.20 / 56.55 s, 13/13 edges |
 | 2026-12-08 | painted rn-new | icu/medic/rn | DONE: four-options (Dec 19), assess-or-act (Dec 20), promise, methotrexate (helmet repainted). PULLED: hydromorphone (face bottles must fade too; re-issued). HELD for repaint / kit revision: look-at, clear-liquid, insulin, hydromorphone, am-i |
-| 2026-12-08 | (next) | | PC idle, waiting for the Mac's kit revision (re-trimmed cast/people, painted caps, glasses, vests, swan fix). Then re-render: the 8 vs, both -extra folders, four-options, promise, and the 5 held rn-new jobs. Each DONE line is pulled while its job re-renders and re-added when it passes. out\DONE-painted.txt has 16 lines now |
+| 2026-12-08 | painted kit revision (1208k / 1208k2) | all | ALL 17 RE-RENDERED AND DONE on the new kit: 8 vs (nebulizer + labetalol as 1208k2: the kettle and tree faces now fade), four-options, promise, hydromorphone, insulin, look-at, clear-liquid, am-i, central-lines wedge + profile. 39-57 s, -15.9 to -16.9 LUFS, flash scan clean, covers 2.6-3.3 MB. Each last-5-s sticker band checked by eye (no faces; tiny ducks in look-at counted as scenery). New tools: painted-rerender.ps1 (pulls DONE lines while a job re-renders), painted-priority.txt (jumps the queue). The batch now reads tag-owned kit lines, -extra and numbered re-issue tags |
+| 2026-12-08 | (next) | | PC idle. out\DONE-painted.txt has 19 lines. Both -extra folders are still on disk with no DONE line, waiting for the Mac to say keep or delete. assess-or-act and methotrexate stay as delivered. Waiting for the next queue |
