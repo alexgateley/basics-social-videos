@@ -56,3 +56,22 @@ Notes for the Mac: (1) RN end card in vs-medrt-common shows @thernbasics; the br
 | 2026-12-08 | painted rn-new | icu/medic/rn | DONE: four-options (Dec 19), assess-or-act (Dec 20), promise, methotrexate (helmet repainted). PULLED: hydromorphone (face bottles must fade too; re-issued). HELD for repaint / kit revision: look-at, clear-liquid, insulin, hydromorphone, am-i |
 | 2026-12-08 | painted kit revision (1208k / 1208k2) | all | ALL 17 RE-RENDERED AND DONE on the new kit: 8 vs (nebulizer + labetalol as 1208k2: the kettle and tree faces now fade), four-options, promise, hydromorphone, insulin, look-at, clear-liquid, am-i, central-lines wedge + profile. 39-57 s, -15.9 to -16.9 LUFS, flash scan clean, covers 2.6-3.3 MB. Each last-5-s sticker band checked by eye (no faces; tiny ducks in look-at counted as scenery). New tools: painted-rerender.ps1 (pulls DONE lines while a job re-renders), painted-priority.txt (jumps the queue). The batch now reads tag-owned kit lines, -extra and numbered re-issue tags |
 | 2026-12-08 | (next) | | PC idle. out\DONE-painted.txt has 19 lines. Both -extra folders are still on disk with no DONE line, waiting for the Mac to say keep or delete. assess-or-act and methotrexate stay as delivered. Waiting for the next queue |
+## 2026-12-09: painted LONG YouTube videos with teaching boards (boards-1209), 8/8 DONE
+
+All 8 delivered in C:\basics\video-render\out\<topic>-long\ (mp4 + chapters.txt + captions.srt) with a DONE line in out\DONE-painted.txt ending "| boards-1209". Each passed: 1920x1080 + audio, -16 LUFS +-1, length = Mac timing.json, flash scan clean, sheet + board frames checked by eye.
+
+| topic | length | LUFS | MB |
+|---|---|---|---|
+| shock-long | 614.13 s | -16.9 | 371 |
+| newborn-long | 612.39 s | -16.7 | 315 |
+| icp-long | 648.35 s | -16.8 | 326 |
+| peds-emergencies-long | 614.89 s | -16.8 | 331 |
+| seizures-long | 601.05 s | -16.8 | 321 |
+| asthma-copd-long | 618.32 s | -16.9 | 385 |
+| pe-dvt-long | 609.01 s | -16.9 | 365 |
+| aki-long | 628.47 s | -16.8 | 375 |
+
+- Older no-board renders kept in out\<topic>-long\old-noboards\. The no-board newborn failed the flash scan (screenshot taken before paint) and never got a DONE line.
+- Mac fixed render.mjs (waits two animation frames before each capture), 15369:44e79a7105a2e77a. Shock used the old file but passed the scan; newborn onward used the new file.
+- Small notes sent to the Mac: shock "block" label partly under the heart; seizures postictal line runs through "confusion".
+- Nothing left in the long queue.
